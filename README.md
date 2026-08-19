@@ -1,3 +1,5 @@
+
+
 # Terra :earth_americas:
 
 ## Perlin Noise Overview
@@ -117,7 +119,7 @@ Noise perlin = new PerlinNoiseGenerator()
     		.persistence(0.5)
 		// The desired (positive, non-zero, double) lacunarity of the generated PerlinNoise object.
     		.lacunarity(2.8)
-		// The desired (positive, [0-1], double) intensity of the NoiseMask being applied to the generated PerlinNoise object.
+		// The desired (non-negative, [0-1], double) intensity of the NoiseMask being applied to the generated PerlinNoise object.
     		.noiseMask(0.5)
 		.generate();
 ```
@@ -133,7 +135,7 @@ Noise perlin = new PerlinNoiseGenerator()
 [fade-function-on]: https://i.imgur.com/G4yoUpG.png "Faded Perlin Noise"
 [fade-function-off]: https://i.imgur.com/77pfRxu.png "Non-faded Perlin Noise"
 [fade-function-graph]: https://i.imgur.com/jhFxziQ.png "The graph of the fade function utilized."
-[fade-function]: http://latex.codecogs.com/gif.latex?f%28x%29%20%3D%206x%5E%7B5%7D%20-%2015x%5E%7B4%7D&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;plus;10x%5E%7B3%7D "Perlin Noise fade function LaTeX."
+[fade-function]: http://latex.codecogs.com/gif.latex?f%28x%29%20%3D%206x%5E%7B5%7D%20-%2015x%5E%7B4%7D&amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;plus;10x%5E%7B3%7D "Perlin Noise fade function LaTeX."
 
 [perlin-seed-x]: https://i.imgur.com/B7FhPhV.png "Perlin Noise with seed X."
 [perlin-seed-y]: https://i.imgur.com/oJhRLLx.png "Perlin Noise with seed Y."
